@@ -13,12 +13,12 @@ public class Child {
 
     @Id
     private String childUsername;
-    @ManyToOne
+  /*  @ManyToOne
     @JoinColumn(name = "child_parent_fk")
-    private Parents childParent;
-    @ManyToOne
+    private Parents childParent*/;
+  /*  @ManyToOne
     @JoinColumn(name = "teacher_child_fk")
-    private Teacher teacher;
+    private Teacher teacher;*/
     @OneToOne
     @JoinColumn(name = "user_child_fk")
     private User childUser;

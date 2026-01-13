@@ -18,7 +18,7 @@ public class Teacher {
     @Id
     private String teacherUserName;
     private String teacherName;
-    @OneToMany(mappedBy = "teacher",orphanRemoval = false,fetch = FetchType.LAZY)
+    @OneToMany(orphanRemoval = false,fetch = FetchType.LAZY)
     private Set<Child> teacherChild;
     @OneToOne
     @JoinColumn(name = "username_fk")

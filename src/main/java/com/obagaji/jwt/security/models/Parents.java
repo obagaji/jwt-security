@@ -20,7 +20,7 @@ public class Parents {
     private String parentName;
     @Embedded
     private Address parentAddress;
-    @OneToMany(mappedBy = "childParent")
+    @OneToMany(orphanRemoval = true)
     private Set<Child> parentChild;
     @OneToOne
     private User userTable;
